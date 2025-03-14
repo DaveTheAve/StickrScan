@@ -3,6 +3,10 @@
 # Learn more about .gitignore:
 #     https://www.atlassian.com/git/tutorials/saving-changes/gitignore
 
+# Project Specifc
+qr_print_sheet.pdf
+qr_codes/
+
 # Node artifact files
 node_modules/
 dist/
